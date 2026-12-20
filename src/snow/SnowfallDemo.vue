@@ -67,7 +67,7 @@ const showStats = ref(true);
 <style scoped>
 .demo-page {
   min-height: 100vh;
-  padding: 48px;
+  padding: 48px 24px;
   font-family: system-ui, sans-serif;
   transition: background 0.3s;
   background: var(--color-background);
@@ -80,11 +80,19 @@ const showStats = ref(true);
 }
 
 .demo-main {
+  width: min(100%, 720px);
   margin-top: 40px;
+  margin-inline: auto;
+  padding: 28px;
   display: flex;
   flex-direction: column;
   gap: 32px;
-  max-width: 640px;
+  border: 1px solid rgb(255 255 255 / 72%);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 30%);
+  color: #233044;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
 }
 
 .card {
@@ -170,5 +178,21 @@ const showStats = ref(true);
   color: #9cf;
   white-space: pre-wrap;
   word-break: break-all;
+}
+
+@media (max-width: 600px) {
+  .demo-page {
+    padding: 56px 16px 24px;
+  }
+
+  .demo-main {
+    padding: 20px;
+    gap: 24px;
+  }
+
+  .snow-img {
+    max-width: 100%;
+    height: auto;
+  }
 }
 </style>

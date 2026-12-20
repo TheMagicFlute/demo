@@ -118,11 +118,11 @@ export function useSnowfall(opts: UseSnowfallOptions = {}): UseSnowfallReturn {
     const container = (opts.container ?? (() => document.body))()
     const inst = mod.createSnowfall(container, options)
     instance.value = inst
-    stats.value = inst.stats
+    stats.value = { ...inst.stats }
 
-    // 轮询 stats（引擎内部原地更新，不需要响应式包装）
+    // Engine mutates stats in place, so publish a fresh snapshot for Vue.
     statsTimer = window.setInterval(() => {
-      if (instance.value) stats.value = instance.value.stats
+      if (instance.value) stats.value = { ...instance.value.stats }
     }, 500)
   }
 
