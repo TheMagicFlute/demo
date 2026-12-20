@@ -96,7 +96,7 @@ function generateNumbers(): void {
     <RouterLink class="back-link" to="/">返回主页</RouterLink>
 
     <div class="page-content">
-      <section class="generator-card" aria-labelledby="page-title">
+      <section class="generator-card" data-snow-surface="box" aria-labelledby="page-title">
         <h1 id="page-title">随机数生成器</h1>
 
         <form class="generator-form" @submit.prevent="generateNumbers">
@@ -149,7 +149,12 @@ function generateNumbers(): void {
       </section>
 
       <section v-if="history.length" class="result-history" aria-label="随机结果记录">
-        <article v-for="record in history" :key="record.id" class="history-card">
+        <article
+          v-for="record in history"
+          :key="record.id"
+          class="history-card"
+          data-snow-surface="box"
+        >
           <p class="generated-time">生成时间：{{ record.generatedAt }}</p>
           <p class="result-details">
             在 [{{ record.lowerBound }}, {{ record.upperBound }}] 中随机 {{ record.numbers.length }} 个

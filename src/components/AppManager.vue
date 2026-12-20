@@ -60,7 +60,11 @@ function updateSnowfall(event: Event): void {
 </script>
 
 <template>
-  <aside class="site-manager" :class="[theme, { expanded: sidebarExpanded }]">
+  <aside
+    class="site-manager"
+    :class="[theme, { expanded: sidebarExpanded }]"
+    :data-snow-surface="sidebarExpanded ? 'box' : undefined"
+  >
     <button
       class="manager-toggle"
       type="button"
@@ -112,7 +116,7 @@ function updateSnowfall(event: Event): void {
 <style scoped>
 .site-manager {
   position: fixed;
-  z-index: 10020;
+  z-index: 9880;
   right: 0;
   bottom: clamp(24px, 20vh, 180px);
   width: 38px;
@@ -146,9 +150,7 @@ function updateSnowfall(event: Event): void {
 }
 
 .site-manager:not(.expanded) {
-  bottom: 33vh;
   width: 42px;
-  height: 54px;
   border-radius: 28px 0 0 28px;
 }
 
