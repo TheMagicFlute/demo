@@ -33,3 +33,70 @@ a,
     padding: 0 2rem;
   }
 }
+
+/* underline with transition effects */
+.trans-underline {
+  background: linear-gradient(to right, hsla(160, 100%, 37%, 0.2)) no-repeat right bottom;
+  background-size: 0 2px;
+  transition: background-size 1s ease-out;
+}
+
+.trans-underline:hover {
+  background-position-x: left;
+  background-size: 100% 2px;
+}
+
+/* covered words */
+.covered,
+.covered rt {
+  background-color: #252525;
+}
+
+.covered,
+.covered a,
+a .covered,
+a.new .covered,
+span.covered a.new,
+span.covered a.external,
+span.covered a.external:visited,
+span.covered a.extiw,
+span.covered a.extiw:visited,
+span.covered a.mw-disambig,
+span.covered a.mw-redirect {
+  transition: color 0.13s linear;
+  color: #252525;
+  text-shadow: none;
+}
+
+span.covered:hover,
+span.covered:active {
+  color: white;
+}
+
+span.covered:hover a,
+a:hover span.covered {
+  color: lightblue;
+}
+
+span.covered:hover a:visited,
+a:visited:hover span.covered {
+  color: #c5cae9;
+}
+
+span.covered:hover a.new,
+a.new:hover span.covered {
+  color: #fcc;
+}
+
+span.covered a.new:hover:visited,
+a.new:hover:visited span.covered {
+  color: #ef9a9a;
+}
+
+span.covered:hover a.extiw:visited,
+a.extiw:visited:hover span.covered {
+  color: #d1c4e9;
+}
+
+/* trans button */
+

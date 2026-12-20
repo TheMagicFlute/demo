@@ -4,8 +4,12 @@
     <h3>
       This is my Vue3 page demo.
       <br />
-      Old page at <a href="https://themagicflute.github.io/">themagicflute.github.io</a>.
+      Old page at
+      <a class="trans-underline" href="https://themagicflute.github.io/"
+        >https://themagicflute.github.io/</a
+      >.
     </h3>
+    <p>Welcome to the updated version of the site!</p>
   </div>
 </template>
 

@@ -63,8 +63,9 @@ body {
   color: var(--color-text);
   background: var(--color-background);
   transition:
-    color 0.5s,
-    background-color 0.5s;
+    color 0.5s ease-in-out,
+    background-color 0.5s ease-in-out,
+    border-color 0.5s ease-in-out;
   line-height: 1.6;
   font-family:
     Inter,
