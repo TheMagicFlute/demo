@@ -587,7 +587,7 @@ export class SurfaceManager {
         }
       }
       if (hasVisible) {
-        ctx.fillStyle = '#d6e3f6'
+        ctx.fillStyle = `rgb(${this.host.getOptions().flakeRgb})`
         ctx.shadowColor = 'rgba(0,8,22,0.35)'
         ctx.shadowBlur = 3 * dpr
         ctx.shadowOffsetY = 1.5 * dpr
@@ -599,7 +599,7 @@ export class SurfaceManager {
             ctx.rect(lx[i] - 0.55, ly[i] - hd[i], 1.1, Math.min(hd[i], 1.3))
           }
         }
-        ctx.fillStyle = '#f7faff'
+        ctx.fillStyle = 'rgba(255,255,255,0.35)'
         ctx.fill()
       }
       ctx.restore()

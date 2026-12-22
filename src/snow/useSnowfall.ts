@@ -54,7 +54,7 @@ const TOUCH_OPTIONS: Partial<SnowfallOptions> = {
   dprCap: 1.5,
 }
 
-const LIGHT_RGB = '120,146,184'
+const LIGHT_RGB = '66,184,131'
 const DARK_RGB = '238,244,255'
 
 function readEnabled(allowToggle: boolean): boolean {

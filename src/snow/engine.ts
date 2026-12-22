@@ -526,6 +526,9 @@ export function createSnowfall(
       } else if (newOptions.textMinSize !== undefined) {
         surfaceManager.build()
       }
+      if (newOptions.flakeRgb !== undefined && newOptions.flakeRgb !== prev.flakeRgb) {
+        surfaceManager.draw(renderer.accumCtx, performance.now(), true)
+      }
       resize()
       restartAnimation()
     },
